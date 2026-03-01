@@ -1,0 +1,25 @@
+@import "tailwindcss";
+ @theme {
+        --color-primary: #0B1C2D,   
+        --color-accent: #132F4C,    
+        --color-surface: #FFFFFF,  
+        --color-bg: #F4F5F7,       
+        --color-ink: #0B1C2D,
+        --color-muted: #6B7280,
+ }
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #F4F5F7;
+  color: #4A4A4A;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: #0B1C2D;
+}
+
+a { text-decoration: none; }
